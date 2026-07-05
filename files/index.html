@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silambarasan S — MCA Student &amp; Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Mobile top bar -->
+<div class="mobile-bar">
+  <button id="sidebarToggle" class="icon-btn" aria-label="Toggle file explorer">☰</button>
+  <span class="mobile-bar-title">portfolio — VS Code</span>
+</div>
+
+<div class="app">
+
+  <!-- SIDEBAR : FILE EXPLORER -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+    </div>
+    <div class="explorer-title">EXPLORER</div>
+    <div class="explorer-project">PORTFOLIO</div>
+    <nav class="file-tree">
+      <a href="#hero" class="file-item" data-target="hero"><span class="file-icon js">{ }</span>index.html</a>
+      <a href="#about" class="file-item" data-target="about"><span class="file-icon java">J</span>About.java</a>
+      <a href="#education" class="file-item" data-target="education"><span class="file-icon py">Py</span>Education.py</a>
+      <a href="#skills" class="file-item" data-target="skills"><span class="file-icon php">P</span>Skills.php</a>
+      <a href="#projects" class="file-item" data-target="projects"><span class="file-icon js">Js</span>Projects.js</a>
+      <a href="#resume" class="file-item" data-target="resume"><span class="file-icon pdf">Pf</span>Resume.pdf</a>
+      <a href="#contact" class="file-item" data-target="contact"><span class="file-icon html">Ht</span>Contact.html</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="git-branch">⎇ main</div>
+      <div class="socials">
+        <a href="https://github.com/SILAMBARASAN2005" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/silambarasan-s-" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN EDITOR AREA -->
+  <div class="editor">
+
+    <!-- Tab bar -->
+    <div class="tab-bar" id="tabBar">
+      <div class="tab active" data-target="hero">index.html</div>
+      <div class="tab" data-target="about">About.java</div>
+      <div class="tab" data-target="education">Education.py</div>
+      <div class="tab" data-target="skills">Skills.php</div>
+      <div class="tab" data-target="projects">Projects.js</div>
+      <div class="tab" data-target="resume">Resume.pdf</div>
+      <div class="tab" data-target="contact">Contact.html</div>
+    </div>
+
+    <main class="content">
+
+      <!-- HERO -->
+      <section id="hero" class="section hero-section">
+        <div class="line-numbers" aria-hidden="true"></div>
+        <div class="code-block">
+          <p><span class="ln"></span><span class="comment">// portfolio.java</span></p>
+          <p><span class="ln"></span><span class="kw">public class</span> <span class="type">Developer</span> {</p>
+          <p><span class="ln"></span>&nbsp;&nbsp;<span class="kw">public static void</span> <span class="fn">main</span>(<span class="type">String</span>[] args) {</p>
+          <p><span class="ln"></span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="type">System</span>.out.println(<span class="str">"<span id="typedText"></span><span class="cursor">|</span>"</span>);</p>
+          <p><span class="ln"></span>&nbsp;&nbsp;}</p>
+          <p><span class="ln"></span>}</p>
+        </div>
+
+        <h1 class="hero-name">Silambarasan</h1>
+        <p class="hero-role">MCA Student &nbsp;·&nbsp; Aspiring Software Developer</p>
+        <p class="hero-tags">
+          <span class="pill">Java</span>
+          <span class="pill">Python</span>
+          <span class="pill">PHP</span>
+          <span class="pill">MySQL</span>
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+
+        <a class="scroll-hint" href="#about">scroll to explore ↓</a>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section">
+        <div class="section-head">
+          <span class="file-tag java">About.java</span>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="code-window">
+          <div class="code-window-bar"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span><span class="code-window-name">About.java</span></div>
+          <div class="code-window-body">
+            <p><span class="lnum">1</span><span class="comment">/**</span></p>
+            <p><span class="lnum">2</span><span class="comment"> * Who I am</span></p>
+            <p><span class="lnum">3</span><span class="comment"> */</span></p>
+            <p><span class="lnum">4</span><span class="kw">public class</span> <span class="type">AboutMe</span> {</p>
+            <p><span class="lnum">5</span>&nbsp;&nbsp;<span class="type">String</span> role = <span class="str">"MCA Student, Software Development Enthusiast"</span>;</p>
+            <p><span class="lnum">6</span></p>
+            <p><span class="lnum">7</span>&nbsp;&nbsp;<span class="type">String</span> summary = <span class="str">"I am currently pursuing my Master of Computer</span></p>
+            <p><span class="lnum">8</span><span class="str">&nbsp;&nbsp;&nbsp;&nbsp;Applications (MCA), building a strong foundation in</span></p>
+            <p><span class="lnum">9</span><span class="str">&nbsp;&nbsp;&nbsp;&nbsp;programming, databases and application design. I enjoy</span></p>
+            <p><span class="lnum">10</span><span class="str">&nbsp;&nbsp;&nbsp;&nbsp;turning ideas into working software — from backend</span></p>
+            <p><span class="lnum">11</span><span class="str">&nbsp;&nbsp;&nbsp;&nbsp;logic in Java and Python to full web apps with PHP</span></p>
+            <p><span class="lnum">12</span><span class="str">&nbsp;&nbsp;&nbsp;&nbsp;and MySQL. I'm looking for opportunities to grow as a</span></p>
+            <p><span class="lnum">13</span><span class="str">&nbsp;&nbsp;&nbsp;&nbsp;software developer and contribute to real-world</span></p>
+            <p><span class="lnum">14</span><span class="str">&nbsp;&nbsp;&nbsp;&nbsp;products."</span>;</p>
+            <p><span class="lnum">15</span>}</p>
+          </div>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-card"><span class="stat-num">4</span><span class="stat-label">Core Languages</span></div>
+          <div class="stat-card"><span class="stat-num">3+</span><span class="stat-label">Academic Projects</span></div>
+          <div class="stat-card"><span class="stat-num">MCA</span><span class="stat-label">Currently Pursuing</span></div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education" class="section">
+        <div class="section-head">
+          <span class="file-tag py">Education.py</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <h3>Master of Computer Applications (MCA)</h3>
+                <span class="timeline-date">2025 — 2027</span>
+              </div>
+              <p class="timeline-org">SNS College of Technology (Autonomous) </p>
+              <p class="timeline-desc">Specializing in software development, database management systems, and web technologies. Coursework includes Java, Python, PHP, MySQL, Data Structures and Software Engineering.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <span class="timeline-date">2022 — 2025</span>
+              </div>
+              <p class="timeline-org">K.S.Rangasamy College of Arts and Science (Autonomous)</p>
+              <p class="timeline-desc">Built a foundation in programming fundamentals, database concepts and web development while completing several hands-on academic projects.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <h3>Higher Secondary (12th), Science</h3>
+                <span class="timeline-date">2021 — 2022</span>
+              </div>
+              <p class="timeline-org">Avvai Matric Higher Seccondary School</p>
+              <p class="timeline-desc">Focused on Mathematics and Computer Science, sparking an early interest in programming.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section">
+        <div class="section-head">
+          <span class="file-tag php">Skills.php</span>
+          <h2>Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <div class="skill-top"><span class="skill-icon java">J</span><h3>Java</h3><span class="skill-pct">85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="85"></div></div>
+            <p class="skill-desc">Object-oriented programming, core Java, and application logic for desktop &amp; console projects.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-top"><span class="skill-icon py">Py</span><h3>Python</h3><span class="skill-pct">80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="80"></div></div>
+            <p class="skill-desc">Scripting, data handling and problem-solving; comfortable with core libraries and clean logic.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-top"><span class="skill-icon php">Ph</span><h3>PHP</h3><span class="skill-pct">78%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="78"></div></div>
+            <p class="skill-desc">Server-side scripting for dynamic websites, form handling, and connecting front-end to database.</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-top"><span class="skill-icon sql">DB</span><h3>MySQL</h3><span class="skill-pct">82%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="82"></div></div>
+            <p class="skill-desc">Database design, queries, joins and normalization for real-world applications.</p>
+          </div>
+
+        </div>
+
+        <div class="interest-banner">
+          <span class="blink">●</span>&nbsp; Actively seeking opportunities in <strong>Software Development</strong>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section">
+        <div class="section-head">
+          <span class="file-tag js">Projects.js</span>
+          <h2>Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-head">
+              <span class="project-index">02</span>
+              <h3>Online Voting System</h3>
+            </div>
+            <p>Developed a full-stack Voters Analysis web application with secure OTP authentication, smart polling, real-time election analytics, and an admin management dashboard.</p>
+            <div class="tag-row">
+              <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">HTML/CSS</span><span class="tag">JS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link">Source Code →</a>
+              <a href="#" class="proj-link">Live Demo →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head">
+              <span class="project-index">04</span>
+              <h3>This Portfolio Website</h3>
+            </div>
+            <p>An IDE-inspired personal portfolio built from scratch with a working PHP-powered contact form.</p>
+            <div class="tag-row">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link">Source Code →</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- RESUME -->
+      <section id="resume" class="section">
+        <div class="section-head">
+          <span class="file-tag pdf">Resume.pdf</span>
+          <h2>Resume</h2>
+        </div>
+
+        <div class="resume-card">
+          <div class="resume-icon">📄</div>
+          <div class="resume-info">
+            <h3>Silambarasan_Resume.pdf</h3>
+            <p>Download my resume for a full summary of my education, skills, and projects.</p>
+          </div>
+          <a href="resume.pdf" download class="btn btn-primary">Download Resume</a>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section">
+        <div class="section-head">
+          <span class="file-tag html">Contact.html</span>
+          <h2>Get In Touch</h2>
+        </div>
+
+        <div class="contact-wrap">
+
+          <div class="contact-info">
+            <p class="contact-intro">Have an opportunity, a project, or just want to say hi? My inbox is open.</p>
+
+            <a href="mailto:rahul.kumar@example.com" class="contact-row">
+              <span class="contact-icon">✉</span> silambarasan202005@gmail.com.com
+            </a>
+            <a href="tel:+911234567890" class="contact-row">
+              <span class="contact-icon">☎</span> +91 9342268456
+            </a>
+            <div class="contact-row">
+              <span class="contact-icon">📍</span> Dharmapuri,TamilNadu,India
+            </div>
+            <a href="https://github.com/SILAMBARASAN2005" target="_blank" rel="noopener" class="contact-row">
+              <span class="contact-icon">⌥</span> github.com/SILAMBARASAN
+            </a>
+            <a href="https://linkedin.com/in/silambarasan-s-" target="_blank" rel="noopener" class="contact-row">
+              <span class="contact-icon">in</span> linkedin.com/Silambarasan S
+            </a>
+          </div>
+
+          <form id="contactForm" class="contact-form" action="contact.php" method="POST">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your name">
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com">
+            </div>
+            <div class="form-row">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required placeholder="Let's talk about...">
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Write your message..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="submitBtn">Send Message</button>
+            <p id="formStatus" class="form-status" role="status"></p>
+          </form>
+
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>designed &amp; built by Silambarasan &nbsp;·&nbsp; © <span id="year"></span></p>
+      </footer>
+
+    </main>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
